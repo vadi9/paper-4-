@@ -1,0 +1,6 @@
+{
+  "name": "Conformal Finance Lab",
+  "description": "Quantitative finance research platform for regime-aware conformal prediction with adaptive pooled calibration under market distribution shift.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
